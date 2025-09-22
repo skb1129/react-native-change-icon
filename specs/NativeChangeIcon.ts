@@ -8,4 +8,10 @@ export interface Spec extends TurboModule {
     getIcon: () => Promise<string>;
 }
 
-export default TurboModuleRegistry.get<Spec>('ChangeIcon');
+const ChangeIcon = TurboModuleRegistry.get<Spec>('ChangeIcon');
+
+export const changeIcon = ChangeIcon.changeIcon;
+export const resetIcon = ChangeIcon.resetIcon;
+export const getIcon = ChangeIcon.getIcon;
+
+export default ChangeIcon;

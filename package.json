@@ -45,8 +45,8 @@
   "packageManager": "^yarn@1.22.19",
   "codegenConfig": {
     "name": "RNChangeIconSpec",
-    "type": "all",
-    "jsSrcsDir": ".",
+    "type": "modules",
+    "jsSrcsDir": "specs",
     "android": {
       "javaPackageName": "com.facebook.fbreact.specs"
     }

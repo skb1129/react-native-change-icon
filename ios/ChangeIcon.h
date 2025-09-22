@@ -1,11 +1,12 @@
-#import <UIKit/UIKit.h>
+#import <Foundation/Foundation.h>
+#import <React/RCTBridgeModule.h>
 
 #ifdef RCT_NEW_ARCH_ENABLED
 #import "RNChangeIconSpec.h"
-@interface ChangeIcon : NSObject <NativeChangeIconSpec, UIApplicationDelegate>
+
+@interface ChangeIcon : NSObject <NativeChangeIconSpec>
 #else
-#import <React/RCTBridgeModule.h>
-@interface ChangeIcon : NSObject <RCTBridgeModule, UIApplicationDelegate>
+@interface ChangeIcon : NSObject <RCTBridgeModule>
 #endif
 
 @end
