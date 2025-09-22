@@ -48,7 +48,7 @@
     "type": "modules",
     "jsSrcsDir": "specs",
     "android": {
-      "javaPackageName": "com.facebook.fbreact.specs"
+      "javaPackageName": "com.reactnativechangeicon"
     }
   }
 }

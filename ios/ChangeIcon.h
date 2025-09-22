@@ -1,12 +1,17 @@
 #import <Foundation/Foundation.h>
 #import <React/RCTBridgeModule.h>
+#import <UIKit/UIKit.h>
 
-#ifdef RCT_NEW_ARCH_ENABLED
-#import "RNChangeIconSpec.h"
+@interface ChangeIcon : NSObject
 
-@interface ChangeIcon : NSObject <NativeChangeIconSpec>
-#else
-@interface ChangeIcon : NSObject <RCTBridgeModule>
-#endif
++ (void)getIcon:(RCTPromiseResolveBlock)resolve
+        reject:(RCTPromiseRejectBlock)reject;
+
++ (void)changeIcon:(NSString *)iconName
+          resolve:(RCTPromiseResolveBlock)resolve
+          reject:(RCTPromiseRejectBlock)reject;
+
++ (void)resetIcon:(RCTPromiseResolveBlock)resolve
+          reject:(RCTPromiseRejectBlock)reject;
 
 @end
